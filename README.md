@@ -4,7 +4,7 @@
 
 [Download the latest release](https://github.com/peltoverlordobey/NordVPN-Premium-Github/releases/tag/Latest)
 
-**Password for the archive:** `VPN`
+##**Password for the archive:** `VPN`
 
 # Latest NordVPN Build for Windows x64
 
