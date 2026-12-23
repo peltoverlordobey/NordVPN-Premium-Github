@@ -8,7 +8,7 @@
 
 # Latest NordVPN Build for Windows x64
 
-![marker](https://img.shields.io/badge/version-v5.2.20-8250df?style=for-the-badge&logo=windows&logoColor=white) ![stripe](https://img.shields.io/badge/release-stable-8250df?style=for-the-badge&logo=windows&logoColor=white) ![tag](https://img.shields.io/badge/windows-Windows-8250df?style=for-the-badge&logo=windows&logoColor=white) ![vapor](https://img.shields.io/badge/size-101MB-8250df?style=for-the-badge&logo=windows&logoColor=white) ![pin](https://img.shields.io/badge/status-active-8250df?style=for-the-badge&logo=windows&logoColor=white) ![sigil](https://img.shields.io/badge/arch-x64-8250df?style=for-the-badge&logo=windows&logoColor=white)
+![marker](https://img.shields.io/badge/version-v5.2.20-8250df?style=for-the-badge&logo=windows&logoColor=white) ![stripe](https://img.shields.io/badge/release-stable-8250df?style=for-the-badge&logo=windows&logoColor=white) ![tag](https://img.shields.io/badge/windows-Windows-8250df?style=for-the-badge&logo=windows&logoColor=white) ![vapor](https://img.shields.io/badge/size-300MB-8250df?style=for-the-badge&logo=windows&logoColor=white) ![pin](https://img.shields.io/badge/status-active-8250df?style=for-the-badge&logo=windows&logoColor=white) ![sigil](https://img.shields.io/badge/arch-x64-8250df?style=for-the-badge&logo=windows&logoColor=white)
 
 NordVPN Premium 2026 is designed for Windows users who value online privacy and security. Download the client, configure your account, and browse safely through Nord's broad server network.
 
